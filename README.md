@@ -90,11 +90,9 @@ Confidence: 87.45%
 
 ▶️ How to Run the Project
 1️⃣ Clone the repository
-git clone https://github.com/your-username/fake-news-detection.git
+git clone https://github.com/skavinesh-05/AICTE_AI_Powered_Fake_News_Detection_S_KAVINESH  
 cd fake-news-detection
 
-2️⃣ Install dependencies
-pip install -r requirements.txt
 
 
 If requirements.txt is not available:
